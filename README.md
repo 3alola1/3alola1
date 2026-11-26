@@ -28,6 +28,5 @@
 
   <br/><br/>
 
-  <i>Think in Bits. Design in Logic. Build in Code.</i>
 
 </div>
